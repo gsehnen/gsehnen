@@ -53,6 +53,7 @@ I work with Linux servers, hosting platforms, web and email infrastructure, trou
 | 🛡️ [modsecurity](https://github.com/gsehnen/modsecurity) | WAF rules for Apache and Nginx, with a focus on web security and mitigating vulnerabilities. |
 | 📬 [imapsync](https://github.com/gsehnen/imapsync) | Python-powered bulk IMAP migrations with dry-run, progress tracking and reports. |
 | 🔐 [cpanel-roundcube-force-password-change](https://github.com/gsehnen/cpanel-roundcube-force-password-change) | Enforce password changes at the next Roundcube webmail login in cPanel environments. |
+| 🚨 [cve-telegram](https://github.com/gsehnen/cve-telegram) | Python-powered CVE monitoring with NVD, CISA KEV and EPSS integration, delivering relevant vulnerability alerts via Telegram. |
 
 ### 🌐 `$ curl -I https://gsehnen.com.br`
 
